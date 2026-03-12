@@ -32,3 +32,9 @@ Then, proceed to the `WalletFactory` class and change its `wallet()` method to r
 
 * Be aware that the `pay()` method of the `Wallet` interface will be executed in a multithreaded environment. Therefore, you must use advanced synchronizers such as locks, semaphores, barriers, etc. 
 
+## 🧪 Testing Results
+
+<p align="center">
+  <img src="TestScreenshot.png" alt="JUnit 5 Test Results - Parallel Execution" width="600"/>
+</p>
+
